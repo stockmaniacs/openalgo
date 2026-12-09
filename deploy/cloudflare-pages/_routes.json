@@ -1,5 +1,17 @@
 {
   "version": 1,
-  "include": ["/*"],
-  "exclude": ["/assets/*", "/images/*", "/docs/*", "/favicon.ico", "/apple-touch-icon.png", "/robots.txt"]
+  "include": [
+    "/*"
+  ],
+  "exclude": [
+    "/assets/*",
+    "/images/*",
+    "/docs/*",
+    "/sounds/*",
+    "/logo.png",
+    "/vite.svg",
+    "/favicon.ico",
+    "/apple-touch-icon.png",
+    "/robots.txt"
+  ]
 }
