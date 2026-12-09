@@ -1,0 +1,14 @@
+[Unit]
+Description=OpenAlgo (gunicorn, eventlet, one worker)
+After=network.target
+
+[Service]
+User=indrajit
+WorkingDirectory=/home/indrajit/openalgo
+ExecStart=/home/indrajit/openalgo/.venv/bin/gunicorn --worker-class eventlet -w 1 --bind unix:/home/indrajit/openalgo/openalgo.sock --umask 007 --timeout 300 app:app
+Restart=always
+RestartSec=5
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target
